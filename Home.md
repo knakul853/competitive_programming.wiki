@@ -16,5 +16,9 @@
                            https://leetcode.com/problems/combination-sum/
                            https://leetcode.com/problems/combination-sum-iii/
                            https://leetcode.com/problems/combinations/
+                           https://leetcode.com/problems/count-numbers-with-unique-digits/
+                           https://leetcode.com/problems/gray-code/
+                           https://leetcode.com/problems/combination-sum-ii/
+                           https://leetcode.com/problems/subsets-ii/
+                           
 
-                 
