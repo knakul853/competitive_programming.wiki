@@ -20,5 +20,8 @@
                            https://leetcode.com/problems/gray-code/
                            https://leetcode.com/problems/combination-sum-ii/
                            https://leetcode.com/problems/subsets-ii/
+                           https://leetcode.com/problems/sequential-digits/
+                           https://leetcode.com/problems/letter-combinations-of-a-phone-number/
+                           https://leetcode.com/problems/palindrome-partitioning/
                            
 
