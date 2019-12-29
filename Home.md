@@ -9,7 +9,9 @@
 
 
                                  ### **problems:  **
-                             https://leetcode.com/problems/path-with-maximum-gold/
+
+
+* 0.                             https://leetcode.com/problems/path-with-maximum-gold/
 * 1.                         https://leetcode.com/problems/permutations/
 * 2.                         https://leetcode.com/problems/generate-parentheses/
 * 3.                         https://leetcode.com/problems/subsets/
