@@ -8,20 +8,20 @@
 ![Backtracking](https://i.imgflip.com/rl0n2.jpg)
 
 
-                 problems: https://leetcode.com/problems/path-with-maximum-gold/
-                           https://leetcode.com/problems/permutations/
-                           https://leetcode.com/problems/generate-parentheses/
-                           https://leetcode.com/problems/subsets/
-                           https://leetcode.com/problems/beautiful-arrangement/
-                           https://leetcode.com/problems/combination-sum/
-                           https://leetcode.com/problems/combination-sum-iii/
-                           https://leetcode.com/problems/combinations/
-                           https://leetcode.com/problems/count-numbers-with-unique-digits/
-                           https://leetcode.com/problems/gray-code/
-                           https://leetcode.com/problems/combination-sum-ii/
-                           https://leetcode.com/problems/subsets-ii/
-                           https://leetcode.com/problems/sequential-digits/
-                           https://leetcode.com/problems/letter-combinations-of-a-phone-number/
-                           https://leetcode.com/problems/palindrome-partitioning/
-                           
-
+                                 ### **problems:  **
+                             https://leetcode.com/problems/path-with-maximum-gold/
+* 1.                         https://leetcode.com/problems/permutations/
+* 2.                         https://leetcode.com/problems/generate-parentheses/
+* 3.                         https://leetcode.com/problems/subsets/
+* 4.                         https://leetcode.com/problems/beautiful-arrangement/
+* 5.                         https://leetcode.com/problems/combination-sum/
+* 6.                         https://leetcode.com/problems/combination-sum-iii/
+* 7.                         https://leetcode.com/problems/combinations/
+* 8.                         https://leetcode.com/problems/count-numbers-with-unique-digits/
+* 9.                         https://leetcode.com/problems/gray-code/
+* 10.                        https://leetcode.com/problems/combination-sum-ii/
+* 11.                        https://leetcode.com/problems/subsets-ii/
+* 12.                        https://leetcode.com/problems/sequential-digits/
+* 13.                        https://leetcode.com/problems/letter-combinations-of-a-phone-number/
+* 14.                        https://leetcode.com/problems/palindrome-partitioning/
+              
