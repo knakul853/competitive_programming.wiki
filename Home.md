@@ -6,12 +6,10 @@
                        combination accept the answer otherwise backtrack wait .... what? 
 
 ![Backtracking](https://i.imgflip.com/rl0n2.jpg)
-
-
                                  ### **problems:  **
 
 
-* 0.                             https://leetcode.com/problems/path-with-maximum-gold/
+* 0.                         https://leetcode.com/problems/path-with-maximum-gold/
 * 1.                         https://leetcode.com/problems/permutations/
 * 2.                         https://leetcode.com/problems/generate-parentheses/
 * 3.                         https://leetcode.com/problems/subsets/
