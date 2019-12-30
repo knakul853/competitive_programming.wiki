@@ -29,4 +29,6 @@
                          https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/
                        https://leetcode.com/problems/permutations-ii
                        https://leetcode.com/problems/split-array-into-fibonacci-sequence/
+                       https://leetcode.com/problems/permutation-sequence/
+                       https://leetcode.com/problems/word-search/
               
