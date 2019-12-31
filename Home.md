@@ -32,4 +32,5 @@
                        https://leetcode.com/problems/permutation-sequence/
                        https://leetcode.com/problems/word-search/
                        https://leetcode.com/problems/restore-ip-addresses/
+                       https://leetcode.com/problems/additive-number/
               
